@@ -1,0 +1,27 @@
+# Backup files
+*.bak
+*.backup
+*~
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local configurations and logs
+dnsmasq.conf
+*.log
+
+# Temporary and editor files
+.DS_Store
+.vscode/
+.idea/

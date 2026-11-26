@@ -1,0 +1,6 @@
+http://127.0.0.1:8000/
+http://127.0.0.1:8000/about.html
+http://127.0.0.1:8000/contact.html
+http://127.0.0.1:8000/products.html
+http://127.0.0.1:8000/products.html?category=network
+http://127.0.0.1:8000/products.html?category=security

@@ -1,0 +1,12 @@
+/
+/404
+/404/
+/406.shtml
+/californiabeach/robots.txt/
+/chyba.html
+/error/404.html
+/error.php
+/newpage.htmlrobots.txt
+/robots.txt
+/robots.txt/
+/www.marui-estate.com/robots.txt
