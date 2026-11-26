@@ -114,3 +114,33 @@ No exploitable security vulnerability was confirmed.
 
 The findings must not be presented as a completed
 production penetration test.
+
+## 11. DNS Validation Cross-check
+
+Environment: Isolated local DNS lab
+DNS Resolver: 127.0.0.1:53535
+Domain: recon.test
+
+Tools:
+- Puredns
+- ProjectDiscovery dnsx v1.3.1
+
+Results:
+- Six candidate subdomains tested.
+- Four hostnames returned A records.
+- All four resolved to 127.0.0.1.
+- Two candidates had no A record.
+- Puredns and dnsx results matched exactly.
+
+Verified hostnames:
+- www.recon.test
+- admin.recon.test
+- api.recon.test
+- dev.recon.test
+
+Conclusion:
+Both DNS validation tools produced matching results
+in the isolated educational lab.
+
+DNS resolution does not establish that a
+web application is running on a hostname.

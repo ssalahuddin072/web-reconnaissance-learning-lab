@@ -1,0 +1,4 @@
+admin.recon.test
+api.recon.test
+dev.recon.test
+www.recon.test
