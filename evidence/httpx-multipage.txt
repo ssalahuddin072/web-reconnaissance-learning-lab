@@ -1,0 +1,4 @@
+http://127.0.0.1:8000/ [200] [Security With Attitude - Recon Lab] [SimpleHTTP/0.6 Python/3.14.10] [Python:3.14.10,SimpleHTTP:0.6]
+http://127.0.0.1:8000/about.html [200] [About - Recon Lab] [SimpleHTTP/0.6 Python/3.14.10] [Python:3.14.10,SimpleHTTP:0.6]
+http://127.0.0.1:8000/contact.html [200] [Contact - Recon Lab] [SimpleHTTP/0.6 Python/3.14.10] [Python:3.14.10,SimpleHTTP:0.6]
+http://127.0.0.1:8000/products.html [200] [Products - Recon Lab] [SimpleHTTP/0.6 Python/3.14.10] [Python:3.14.10,SimpleHTTP:0.6]

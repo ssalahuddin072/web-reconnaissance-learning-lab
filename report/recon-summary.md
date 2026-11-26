@@ -75,3 +75,42 @@ DNS validation and archived URL analysis.
 
 Further testing requires explicit authorization
 and appropriate scope validation.
+
+## 9. Additional Practical Results
+
+### HTTP Verification
+- ProjectDiscovery httpx verified four local pages.
+- All four pages returned HTTP 200.
+- SimpleHTTP/0.6 and Python 3.14.10 were detected.
+
+### Visual Evidence
+- Gowitness captured four local page screenshots.
+- The gorod browser driver resolved a screenshot timeout.
+
+### Content Discovery
+- ffuf identified five matching root-level paths.
+- Feroxbuster demonstrated recursive discovery.
+- Dirsearch identified nested directories and files.
+- The local /admin directory redirected to /admin/.
+
+### JavaScript Reconnaissance
+- Katana discovered the JavaScript asset.
+- Two paths were extracted from JavaScript:
+  /api/status.json
+  /admin/reports/2026.html
+
+### Parameter Discovery
+- Arjun reported three candidate parameters.
+- category and q were manually verified.
+- security was confirmed as a false positive
+  in the local educational API.
+
+## 10. Assessment Limitations
+
+These results demonstrate reconnaissance techniques
+and manual verification in an isolated local lab.
+
+No exploitable security vulnerability was confirmed.
+
+The findings must not be presented as a completed
+production penetration test.

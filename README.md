@@ -94,3 +94,60 @@ systems with explicit authorization.
 
 This is an educational reconnaissance project,
 not a completed professional penetration test.
+
+## Advanced Reconnaissance Practice
+
+The lab was extended with additional practical exercises.
+
+### HTTP Probing
+- ProjectDiscovery httpx
+- HTTP status and technology verification
+- Multi-page service validation
+
+### Visual Reconnaissance
+- Gowitness with Chromium
+- Screenshot collection for four local pages
+- JSONL evidence collection
+
+### Content Discovery
+- ffuf for wordlist-based discovery
+- Feroxbuster for recursive discovery
+- Dirsearch for recursive directory enumeration
+- HTTP redirect and response verification
+
+### JavaScript Analysis
+- JavaScript asset identification using Katana
+- API endpoint discovery
+- Static JavaScript reference analysis
+
+### Parameter Discovery
+- Arjun automated GET parameter detection
+- Python dynamic API for controlled testing
+- Manual verification of parameter findings
+- False-positive identification
+
+## Running the Local Lab
+
+Start the static website:
+
+    cd site
+    python3 -m http.server 8000 --bind 127.0.0.1
+
+Start the dynamic API from the repository root
+in another terminal:
+
+    python3 api/dynamic_lab.py
+
+Both services are restricted to loopback interfaces.
+
+## Additional Evidence
+
+The evidence directory contains selected outputs
+from httpx, ffuf, Feroxbuster, Dirsearch, Katana,
+and Gowitness.
+
+The report directory includes manual Arjun
+parameter verification results.
+
+All findings are educational and limited
+to the controlled lab environment.

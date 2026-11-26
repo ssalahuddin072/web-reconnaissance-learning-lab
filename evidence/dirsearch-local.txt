@@ -1,0 +1,8 @@
+# Dirsearch started at 2026-11-26 14:01:18 as: /usr/lib/python3/dist-packages/dirsearch/dirsearch.py -u http://127.0.0.1:8000/ -w /home/kali/recon-lab/ferox-wordlist.txt -r -R 3 -t 2 --max-rate=5 -o /home/kali/recon-lab/results/dirsearch-local.txt
+301     0B http://127.0.0.1:8000/admin  ->  /admin/
+200   137B http://127.0.0.1:8000/contact.html
+200   136B http://127.0.0.1:8000/about.html
+200   338B http://127.0.0.1:8000/products.html
+200    27B http://127.0.0.1:8000/notes.txt
+301     0B http://127.0.0.1:8000/admin/reports  ->  /admin/reports/
+200    36B http://127.0.0.1:8000/admin/reports/2026.html
