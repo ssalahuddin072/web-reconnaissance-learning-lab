@@ -1,0 +1,36 @@
+
+
+  ________.__                        .__  {1.4.3}
+ /  _____/|  |__ _____   __ _________|__|
+/   \  ___|  |  \\__  \ |  |  \_  __ \  |
+\    \_\  \   Y  \/ __ \|  |  /|  | \/  |
+ \______  /___|  (____  /____/ |__|  |__|
+        \/     \/     \/         https://github.com/r0oth3x49
+                                 An advanced SQL injection detection & exploitation tool.
+  
+
+
+[*] starting @ 09:05:31 /2026-11-27/
+
+[09:05:31] [INFO] flushing session file
+[09:05:31] [INFO] testing connection to the target URL
+[09:05:31] [INFO] testing if the target URL content is stable
+[09:05:32] [INFO] target URL content is stable
+[09:05:32] [WARNING] heuristic (basic) test shows that GET parameter 'id' might not be injectable
+[09:05:32] [INFO] testing for SQL injection on GET parameter 'id'
+[09:05:32] [INFO] testing 'AND boolean-based blind - WHERE or HAVING clause'
+[09:05:49] [INFO] testing 'OR boolean-based blind - WHERE or HAVING clause (NOT)'
+[09:06:01] [INFO] testing 'OR boolean-based blind - WHERE or HAVING clause'
+[09:06:19] [INFO] testing 'Boolean-based blind - Parameter replace'
+[09:06:26] [INFO] testing 'Boolean-based blind - Parameter replace (original value)'
+[09:06:27] [INFO] testing 'boolean-based blind - WHERE or HAVING clause (CASE STATEMENT)'
+[09:06:44] [INFO] testing 'AND boolean-based blind - WHERE or HAVING clause (MySQL comment)'
+[09:06:50] [INFO] testing 'OR boolean-based blind - WHERE or HAVING clause (MySQL comment)'
+[09:06:56] [INFO] testing 'OR boolean-based blind - WHERE or HAVING clause (NOT - MySQL comment)'
+[09:07:02] [INFO] testing 'MySQL RLIKE boolean-based blind - WHERE, HAVING, ORDER BY or GROUP BY clause'
+[09:07:03] [INFO] testing 'MySQL boolean-based blind - (IF STATEMENT)'
+[09:07:09] [WARNING] GET parameter 'id' does not seem to be injectable
+[09:07:09] [CRITICAL] all tested parameters do not appear to be injectable.
+
+[*] ending @ 09:07:09 /2026-11-27/
+

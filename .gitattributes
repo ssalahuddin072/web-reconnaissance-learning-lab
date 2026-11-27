@@ -1,0 +1,3 @@
+# Preserve raw scanner logs without whitespace warnings
+evidence/sqlmap/*.txt -whitespace
+evidence/ghauri/*.txt -whitespace

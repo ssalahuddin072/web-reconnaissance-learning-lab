@@ -182,3 +182,37 @@ control. Known file paths may remain accessible.
 
 Workflow:
 Detect -> Verify -> Remediate -> Retest -> Report
+
+## Security Testing Case Studies
+
+Three intentionally vulnerable localhost applications
+were used for detection, remediation and retesting.
+
+| Tool | Database / Issue | Outcome |
+|------|------------------|---------|
+| SQLMap | SQLite SQL Injection | Fixed and retested |
+| Ghauri | MariaDB SQL Injection | Fixed and retested |
+| Dalfox | Reflected XSS | Fixed and retested |
+
+### Documentation
+
+- [Security Testing Summary](report/security-testing-summary.md)
+- [SQLMap Case Study](report/sqli-remediation-report.md)
+- [Ghauri Case Study](report/ghauri-remediation-report.md)
+- [Dalfox XSS Case Study](report/xss-remediation-report.md)
+
+### Lab Source Code
+
+- labs/sqlmap-sqlite/
+- labs/ghauri-mariadb/
+- labs/dalfox-xss/
+
+All applications bind to localhost.
+
+The MariaDB lab requires a separately configured
+local database and private credentials.
+
+No production application was tested.
+
+These educational results are not a complete
+penetration test or security certification.

