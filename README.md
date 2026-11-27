@@ -151,3 +151,34 @@ parameter verification results.
 
 All findings are educational and limited
 to the controlled lab environment.
+
+## Vulnerability Detection and Remediation Lab
+
+A controlled directory listing misconfiguration
+was created and tested using Nuclei.
+
+### Detection
+- Custom Nuclei YAML template
+- Initial finding: 1
+- Educational severity classification: Low
+
+### Remediation
+- Added an index.html file
+- Suppressed automatic directory listing
+
+### Retesting
+- Nuclei findings after remediation: 0
+- Directory HTTP status: 200
+- Direct access to known training-note.txt: 200
+
+### Important Limitation
+Adding an index page does not implement access
+control. Known file paths may remain accessible.
+
+### Evidence
+- evidence/nuclei/
+- templates/
+- report/directory-listing-report.md
+
+Workflow:
+Detect -> Verify -> Remediate -> Retest -> Report

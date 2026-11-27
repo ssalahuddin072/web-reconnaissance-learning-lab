@@ -1,0 +1,6 @@
+http://recon.test/products?category=security&page=1
+http://recon.test/products?category=network&page=2
+http://recon.test/search?q=linux&sort=asc
+http://recon.test/blog?id=42
+http://recon.test/blog?id=43&debug=false
+http://recon.test/about

@@ -1,0 +1,23 @@
+id: recon-local-api-detection
+
+info:
+  name: Educational Local API Detection
+  author: recon-lab
+  severity: info
+  description: Detects a known local lab JSON marker, not a vulnerability.
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/api/status.json"
+
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+
+      - type: word
+        part: body
+        words:
+          - '"environment":"local-lab"'

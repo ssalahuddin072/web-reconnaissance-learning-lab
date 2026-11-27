@@ -1,0 +1,2 @@
+/admin/reports/2026.html
+/api/status.json

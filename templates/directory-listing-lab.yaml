@@ -1,0 +1,23 @@
+id: local-directory-listing-demo
+
+info:
+  name: Local Directory Listing Misconfiguration
+  author: recon-lab
+  severity: low
+  description: Detects directory listing in a controlled lab.
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/exposed-listing-lab/"
+
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+
+      - type: word
+        part: body
+        words:
+          - "Directory listing for /exposed-listing-lab/"
